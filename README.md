@@ -144,7 +144,7 @@ tail -f logs/application.log
    - Sélectionner la source Prometheus
    - Cliquer **Import**
 
-![img_11.png](img_11.png)
+<img width="1905" height="947" alt="image" src="https://github.com/user-attachments/assets/b9882be1-17ed-4ab0-b3ee-87b563ba6607" />
 
 ![img_13.png](img_13.png)
 ---
