@@ -1,0 +1,106 @@
+2026-06-28T19:40:44.849+01:00  INFO 24272 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 24272 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T19:40:44.855+01:00 DEBUG 24272 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T19:40:44.858+01:00  INFO 24272 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T19:40:48.343+01:00  INFO 24272 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T19:40:48.413+01:00  INFO 24272 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T19:40:48.415+01:00  INFO 24272 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T19:40:48.583+01:00  INFO 24272 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T19:40:48.584+01:00  INFO 24272 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3552 ms
+2026-06-28T19:40:50.167+01:00  INFO 24272 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T19:40:50.374+01:00  INFO 24272 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-28T19:40:50.409+01:00  INFO 24272 --- [main] m.e.t.Tp16MonitoringApplication          : Started Tp16MonitoringApplication in 7.317 seconds (process running for 9.243)
+2026-06-28T19:40:58.908+01:00  INFO 6816 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 6816 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T19:40:58.912+01:00 DEBUG 6816 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T19:40:58.913+01:00  INFO 6816 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T19:41:02.245+01:00  INFO 6816 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T19:41:02.287+01:00  INFO 6816 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T19:41:02.288+01:00  INFO 6816 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T19:41:02.477+01:00  INFO 6816 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T19:41:02.478+01:00  INFO 6816 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3414 ms
+2026-06-28T19:41:04.197+01:00  INFO 6816 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T19:41:04.334+01:00  WARN 6816 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-06-28T19:43:59.304+01:00  INFO 21616 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 21616 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T19:43:59.309+01:00 DEBUG 21616 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T19:43:59.311+01:00  INFO 21616 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T19:44:02.359+01:00  INFO 21616 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T19:44:02.399+01:00  INFO 21616 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T19:44:02.400+01:00  INFO 21616 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T19:44:02.557+01:00  INFO 21616 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T19:44:02.558+01:00  INFO 21616 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3104 ms
+2026-06-28T19:44:04.009+01:00  INFO 21616 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T19:44:04.130+01:00  WARN 21616 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-06-28T19:44:04.179+01:00  INFO 21616 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-28T19:44:04.231+01:00 ERROR 21616 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8082 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8082 or configure this application to listen on another port.
+
+2026-06-28T19:48:14.196+01:00  INFO 26496 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 26496 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T19:48:14.201+01:00 DEBUG 26496 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T19:48:14.203+01:00  INFO 26496 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T19:48:18.146+01:00  INFO 26496 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T19:48:18.189+01:00  INFO 26496 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T19:48:18.190+01:00  INFO 26496 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T19:48:18.345+01:00  INFO 26496 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T19:48:18.346+01:00  INFO 26496 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3818 ms
+2026-06-28T19:48:19.800+01:00  INFO 26496 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T19:48:19.964+01:00  INFO 26496 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-28T19:48:19.991+01:00  INFO 26496 --- [main] m.e.t.Tp16MonitoringApplication          : Started Tp16MonitoringApplication in 7.33 seconds (process running for 9.363)
+2026-06-28T19:58:18.443+01:00  INFO 25896 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 25896 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T19:58:18.447+01:00 DEBUG 25896 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T19:58:18.449+01:00  INFO 25896 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T19:58:21.743+01:00  INFO 25896 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T19:58:21.788+01:00  INFO 25896 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T19:58:21.791+01:00  INFO 25896 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T19:58:21.981+01:00  INFO 25896 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T19:58:21.982+01:00  INFO 25896 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3378 ms
+2026-06-28T19:58:23.631+01:00  INFO 25896 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T19:58:23.817+01:00  INFO 25896 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-28T19:58:23.852+01:00  INFO 25896 --- [main] m.e.t.Tp16MonitoringApplication          : Started Tp16MonitoringApplication in 6.617 seconds (process running for 7.979)
+2026-06-28T20:11:57.773+01:00  INFO 7868 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 7868 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T20:11:57.777+01:00 DEBUG 7868 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T20:11:57.778+01:00  INFO 7868 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T20:12:00.716+01:00  INFO 7868 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T20:12:00.757+01:00  INFO 7868 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T20:12:00.757+01:00  INFO 7868 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T20:12:00.905+01:00  INFO 7868 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T20:12:00.905+01:00  INFO 7868 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2972 ms
+2026-06-28T20:12:02.239+01:00  INFO 7868 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T20:12:02.355+01:00  INFO 7868 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-28T20:12:02.372+01:00  INFO 7868 --- [main] m.e.t.Tp16MonitoringApplication          : Started Tp16MonitoringApplication in 5.73 seconds (process running for 7.022)
+2026-06-28T20:13:10.950+01:00  INFO 7868 --- [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-28T20:13:10.951+01:00  INFO 7868 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-28T20:13:10.952+01:00  INFO 7868 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-28T20:39:26.340+01:00  INFO 18272 --- [main] m.e.t.Tp16MonitoringApplication          : Starting Tp16MonitoringApplication using Java 23.0.1 with PID 18272 (C:\Users\Lenovo\Downloads\tp16-monitoring\target\classes started by Lenovo in C:\Users\Lenovo\Downloads\tp16-monitoring)
+2026-06-28T20:39:26.343+01:00 DEBUG 18272 --- [main] m.e.t.Tp16MonitoringApplication          : Running with Spring Boot v3.3.4, Spring v6.1.13
+2026-06-28T20:39:26.345+01:00  INFO 18272 --- [main] m.e.t.Tp16MonitoringApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-06-28T20:39:29.846+01:00  INFO 18272 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8082 (http)
+2026-06-28T20:39:29.884+01:00  INFO 18272 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-28T20:39:29.884+01:00  INFO 18272 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.30]
+2026-06-28T20:39:30.039+01:00  INFO 18272 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-06-28T20:39:30.040+01:00  INFO 18272 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3542 ms
+2026-06-28T20:39:31.314+01:00  INFO 18272 --- [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 16 endpoints beneath base path '/actuator'
+2026-06-28T20:39:31.467+01:00  INFO 18272 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8082 (http) with context path '/'
+2026-06-28T20:39:31.488+01:00  INFO 18272 --- [main] m.e.t.Tp16MonitoringApplication          : Started Tp16MonitoringApplication in 6.282 seconds (process running for 7.603)
+2026-06-28T20:39:35.937+01:00  INFO 18272 --- [http-nio-8082-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-28T20:39:35.938+01:00  INFO 18272 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-28T20:39:35.939+01:00  INFO 18272 --- [http-nio-8082-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-06-28T20:39:40.987+01:00  INFO 18272 --- [http-nio-8082-exec-3] m.e.tp16monitoring.service.DemoService   : Démarrage du traitement des données
+2026-06-28T20:39:41.498+01:00  INFO 18272 --- [http-nio-8082-exec-3] m.e.tp16monitoring.service.DemoService   : Traitement terminé avec succès
+2026-06-28T20:40:21.015+01:00  INFO 18272 --- [http-nio-8082-exec-3] m.e.tp16monitoring.service.DemoService   : Démarrage du traitement des données
+2026-06-28T20:40:21.532+01:00  INFO 18272 --- [http-nio-8082-exec-3] m.e.tp16monitoring.service.DemoService   : Traitement terminé avec succès
+2026-06-28T20:40:23.509+01:00  INFO 18272 --- [http-nio-8082-exec-4] m.e.tp16monitoring.service.DemoService   : Démarrage du traitement des données
+2026-06-28T20:40:24.016+01:00  INFO 18272 --- [http-nio-8082-exec-4] m.e.tp16monitoring.service.DemoService   : Traitement terminé avec succès
+2026-06-28T20:41:04.224+01:00  INFO 18272 --- [http-nio-8082-exec-4] m.e.tp16monitoring.service.DemoService   : Démarrage du traitement des données
+2026-06-28T20:41:04.727+01:00  INFO 18272 --- [http-nio-8082-exec-4] m.e.tp16monitoring.service.DemoService   : Traitement terminé avec succès
